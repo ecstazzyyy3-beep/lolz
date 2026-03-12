@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Ukraine Threat Monitor</title>
+<link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&amp;family=Rajdhani:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+
+<link href="style.css" rel="stylesheet"/></head>
+<body>
+<div id="app">
+<div id="topbar">
+<div class="tb-dot"></div>
+<div class="tb-logo">UKRAINE · THREAT MONITOR</div>
+<div class="tb-stat">
+<div class="tb-val red" id="s-active">—</div>
+<div class="tb-lbl">Загрози</div>
+</div>
+<div class="tb-stat">
+<div class="tb-val orange" id="s-regions">—</div>
+<div class="tb-lbl">Регіони</div>
+</div>
+<div class="tb-stat">
+<div class="tb-val accent" id="s-total">—</div>
+<div class="tb-lbl">Всього</div>
+</div>
+<div class="tb-spacer"></div>
+<div id="clock">—</div>
+<button id="ref-btn" onclick="doFetch()">↻ ОНОВИТИ</button>
+</div>
+<div id="body">
+<div id="map-wrap">
+<div id="map"></div>
+<div id="legend">
+<div class="lg-row"><div class="lg-dot" style="background:var(--red)"></div>Тривога / Ракети</div>
+<div class="lg-row"><div class="lg-dot" style="background:var(--orange)"></div>Артилерія</div>
+<div class="lg-row"><div class="lg-dot" style="background:var(--yellow)"></div>Дрони</div>
+<div class="lg-row"><div class="lg-dot" style="background:var(--green)"></div>Відбій</div>
+<div class="lg-row"><div class="lg-dot" style="background:var(--dim)"></div>Немає даних</div>
+</div>
+</div>
+<div id="sidebar">
+<div class="sb-head">СТРІЧКА · @ukrainealarmsignal</div>
+<div id="feed"><div class="feed-empty">ЗАВАНТАЖЕННЯ...</div></div>
+</div>
+</div>
+</div>
+<div id="loading">
+<div class="spin"></div>
+<div class="load-txt">ЗАВАНТАЖЕННЯ ДАНИХ...</div>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script></body>
+</html>
